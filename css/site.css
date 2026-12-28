@@ -36,6 +36,7 @@ a{color:inherit}
 
 .team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px 40px;max-width:1360px;margin:36px auto 0}
 .team img{width:100%;aspect-ratio:13/20;object-fit:cover}
+.zonder-foto::before{content:"";display:block;aspect-ratio:13/20}
 .team h3{font-size:26px;margin-top:22px}
 .team .jaar{font-weight:700;font-size:16px;margin-bottom:16px}
 .team p{font-size:15px;line-height:1.8}
@@ -68,6 +69,7 @@ footer address a{text-decoration:none}footer address a:hover{text-decoration:und
 .tegels,.team{max-width:340px}
 .team,.voet{grid-template-columns:minmax(0,1fr)}
 .klein{margin-left:0}
+.zonder-foto::before{display:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tegel *,.tegel::before{transition:none}}
 .kaart:not(:has(iframe)){background:#1c1c1c;min-height:300px;padding:28px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
